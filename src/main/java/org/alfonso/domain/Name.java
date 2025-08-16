@@ -1,0 +1,18 @@
+package org.alfonso.domain;
+
+import lombok.Getter;
+
+@Getter
+public class Name
+{
+    private String value;
+
+    public Name (String value)
+    {
+        this.value = value;
+    }
+
+    public String getValue() {
+        return value;
+    }
+}
